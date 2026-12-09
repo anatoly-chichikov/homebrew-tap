@@ -2,16 +2,9 @@ class Kamishibai < Formula
   desc "Turn a list of words into an illustrated anki deck with native-speaker audio"
   homepage "https://github.com/anatoly-chichikov/kamishibai"
 
-  url "https://github.com/anatoly-chichikov/kamishibai/archive/refs/tags/v1.19.2.tar.gz"
-  sha256 "8750968eb2b1cb7aed126eb4d73ba1e2b583efffbb4c716ad233d383d332af46"
+  url "https://github.com/anatoly-chichikov/kamishibai/archive/refs/tags/v1.20.0.tar.gz"
+  sha256 "55deeead1b2fd49c9199743edbb22a1e23e0b713f5686c56f93cb48a7c594a75"
   license "Apache-2.0"
-
-  bottle do
-    root_url "https://github.com/anatoly-chichikov/homebrew-tap/releases/download/kamishibai-1.19.2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "27b610c24f5c06a960dd6b41f157f6a1ca1201b8f80034f3a231cf0ca2dfb1fa"
-    sha256 cellar: :any,                 arm64_linux:   "7e18567a1755af8f6c6f3b291e6fac88b8b8f7a912b5c6ae276d62aadae47b9a"
-    sha256 cellar: :any,                 x86_64_linux:  "768188542e198ecce87547c27d73e667b7c2291f4a8f765fc07b6a169ada2a2f"
-  end
 
   depends_on "cmake" => :build
   depends_on "llvm" => :build
@@ -42,6 +35,6 @@ class Kamishibai < Formula
   end
 
   test do
-    assert_equal "kamishibai 1.19.2", shell_output("#{bin}/kamishibai --version").strip
+    assert_equal "kamishibai 1.20.0", shell_output("#{bin}/kamishibai --version").strip
   end
 end
