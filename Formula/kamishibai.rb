@@ -6,6 +6,13 @@ class Kamishibai < Formula
   sha256 "889d6c202e02f633f382e823d9f6dbecc289627ccd05dc23eab4b772ca48f276"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://github.com/anatoly-chichikov/homebrew-tap/releases/download/kamishibai-1.24.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d7b6aad2f194bad62b3c59841e9c4eae34884290f12707a5e9a518fb44e0d323"
+    sha256 cellar: :any,                 arm64_linux:   "cf69526d676831e82e0f18b5805b9796309c43c7b19a00aafe37c42567f588bf"
+    sha256 cellar: :any,                 x86_64_linux:  "616fcc4d7e22bb3b9ad9a8ce92cdc38b9a18570b997309fea2c4b4102d6f1969"
+  end
+
   depends_on "cmake" => :build
   depends_on "llvm" => :build
   depends_on "pkgconf" => :build
